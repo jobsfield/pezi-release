@@ -1,6 +1,10 @@
 NEW
 
-- Added a toggle that automatically extracts media from pasted links on supported sites
+- Added Media Info captions that show annotations and URLs beneath thumbnails, with controls for how much text is displayed
+- Expanded clipboard link automation so pasted links can start media extraction or a webpage preview on their own, with an option to turn it off
+- Selected thumbnails no longer show a border, and clicking empty space or pressing Esc now clears the selection
+- Kept thumbnails and captions aligned while resizing the gallery window
+- Made large-library sync smoother so big transfers no longer slow down the Mac
 
 RECENT
 
@@ -11,5 +15,3 @@ RECENT
 - Improved the reliability of the Pezi Screen Saver for Lifetime License users
 - Nearby Sync lets paired Macs stay in sync automatically when placed next to each other
 - Further improved scrolling performance, reducing trackpad latency to under 10 ms
-- Create subfolders within any folder
-- Pezi for Mac is now ready to sync with the upcoming Pezi for iPhone
