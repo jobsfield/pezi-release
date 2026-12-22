@@ -3,6 +3,15 @@
     <channel>
         <title>Pezi</title>
         <item>
+            <title>1.0.48</title>
+            <pubDate>Tue, 22 Dec 2026 13:24:38 +0800</pubDate>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://jobsfield.github.io/pezi-release/Pezi.app.md</sparkle:releaseNotesLink>
+            <enclosure url="https://jobsfield.github.io/pezi-release/Pezi.app.zip" length="11736360" type="application/octet-stream" sparkle:edSignature="Q+87Vl97M8T4A5Nmn/+AQNPuoG5R2fFTXfCnyEUFu2JfeHEe70UHX9WfZKngduMdi5y6d/+HgEtI7dLJV+bbDg=="/>
+        </item>
+        <item>
             <title>1.0.47</title>
             <pubDate>Fri, 18 Dec 2026 21:51:26 +0800</pubDate>
             <sparkle:version>47</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://jobsfield.github.io/pezi-release/Pezi.app.md</sparkle:releaseNotesLink>
             <enclosure url="https://jobsfield.github.io/pezi-release/Pezi.app.zip" length="11648121" type="application/octet-stream" sparkle:edSignature="Z8zUd0kA8z1+I7K1eczYMsgd3nEf9TrbUFCpwTGGA03O7Dvcwm1Z+VXayypRa6L6EO6Wg+r46vrtHBFhsfsNBw=="/>
-        </item>
-        <item>
-            <title>1.0.45</title>
-            <pubDate>Tue, 24 Nov 2026 18:05:34 +0800</pubDate>
-            <sparkle:version>45</sparkle:version>
-            <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://jobsfield.github.io/pezi-release/Pezi.app.md</sparkle:releaseNotesLink>
-            <enclosure url="https://jobsfield.github.io/pezi-release/Pezi.app.zip" length="11445598" type="application/octet-stream" sparkle:edSignature="62fuQtvTWTcdf63cj4Dz+kgC8v+ChqwGgHettlTO1PolLl8zxkDzsUwnSvhc+pWL6DkxhKAD83lnPzWvK3ATAA=="/>
         </item>
     </channel>
 </rss>
